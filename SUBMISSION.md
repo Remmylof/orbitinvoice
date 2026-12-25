@@ -14,9 +14,9 @@ working product 30, innovation 25, market fit 25, code quality 20.
   then verifies settlement from Horizon operation records by tx hash —
   amount, destination and asset checked in code. No private keys are
   handled anywhere; payer signs in their own wallet.
-- Repo: [public GitHub repo — browser step, unpacked source not zip]
-- Tx evidence: [testnet tx hash — Ridwan sends one small testnet payment
-  to his own address with memo INV-DEMO, paste hash here + README]
+- Repo: https://github.com/Remmylof/orbitinvoice
+- Tx evidence: testnet demo tx f96390239df9612132d76e96c6f9f75d0742afb65d16fa19c31bb213a570b0ba, memo INV-DEMO, 1 test XLM, ledger 6437690, Horizon testnet verified successful; payer GCHH5SPSXTT2MR7UPFDEIJOE4PHJWO5LJYLQKG54GAETHUA2XP4NDX2S, vendor GCSUACJ77TUCP5UKLSTWCUO3LN6XAORIPFXZPI2S3JGJXKW444Q2S7TF; throwaway testnet accounts, not Ridwan's wallet, no real XLM
+  
 - Demo video: optional, skip unless time.
 
 ## Remaining steps (browser + Ridwan)
